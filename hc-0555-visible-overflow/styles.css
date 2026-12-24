@@ -1,0 +1,16 @@
+:root { font-size: 16px; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #172538; background: #fff; }
+button, input, select, textarea { font: inherit; }
+button, input, select, textarea { padding: 8px; }
+button, a, input, select, textarea, summary { outline-offset: 4px; }
+:focus-visible { outline: 3px solid #2563eb; }
+label { display: block; margin-block: 8px; }
+img, svg { max-width: 100%; }
+.demo { padding: 16px; border: 1px solid #94a3b8; }
+.item { padding: 12px; background: #dbeafe; border: 1px solid #64748b; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
+
+.target {
+  overflow: visible;
+}

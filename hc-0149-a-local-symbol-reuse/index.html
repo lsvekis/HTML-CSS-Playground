@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src data:; script-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>A local symbol reuse</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg class="target" viewBox="0 0 200 120" width="200" height="120" role="img" aria-labelledby="image-title">
+<title id="image-title">Local illustration</title>
+<defs>
+<g id="dot">
+<circle r="10" fill="#244f9c"/></g></defs>
+<use href="#dot" x="50" y="60"/>
+<use href="#dot" x="100" y="60"/>
+<use href="#dot" x="150" y="60"/></svg>
+</body>
+</html>
